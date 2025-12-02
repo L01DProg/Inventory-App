@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import logo from "../assets/Retrack.png";
 
@@ -12,7 +12,14 @@ export default function Login() {
 
   const navigate = useNavigate();
 
+  const authToken = localStorage.getItem("authToken");
 
+  useEffect(() => {
+    if(authToken) {
+      navigate('/dashboard');
+    }
+  }), [navigate];
+  
   const handleLogin = async (e) => {
     e.preventDefault();
     setError("");
