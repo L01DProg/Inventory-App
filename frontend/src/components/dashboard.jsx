@@ -79,19 +79,10 @@ const Dashboard = () => {
               fontWeight: "bold",
             }}
           >
-            Re<span style={{ color: "orangered" }}>Tra</span>
-            <span style={{ color: "yellow" }}>ck</span>
+            Re<span>Tra</span>
+            <span>ck</span>
           </h2>
-          <h4
-            style={{
-              color: "orangered",
-              fontFamily: "Arial",
-              fontWeight: "bold",
-            }}
-          >
-            Inv<span style={{ color: "darkblue" }}>ent</span>
-            <span style={{ color: "yellow" }}>ory</span>
-          </h4>
+          <h4 style={{color:"darkblue"}}>Inventory</h4>
         </div>
       </header>
 
